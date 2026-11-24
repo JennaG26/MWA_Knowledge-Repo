@@ -1,0 +1,8 @@
+"databricks-genie-one": {
+  "tools": "*",
+  "type": "http",
+  "url": "https://adb-2465710728947407.7.azuredatabricks.net/ai-gateway/mcp-services/system.ai.genie_one_mcp?o=2465710728947407",
+  "oauthClientId": "673ed0e5-5ac0-4c5d-b446-734bf68f51fe",
+  "oauthPublicClient": true,
+  "auth": { "redirectPort": 3334 }
+}

@@ -1,0 +1,22 @@
+Large Prompt
+
+# Project Name
+I am going to work on spinning up a project in this repo to one-sentence description of the end goal. The thought is that describe the core workflow: what inputs come in, what an agent/system does with them, and what output is produced.
+
+## Purpose
+We need to research options and propose solutions to accomplish what this project is trying to do. We'll work in phases:
+1. **Research** — survey available tools, services, and approaches.
+2. **Architecture** — propose a high-level design.
+3. **Modeling** — define concrete details (API surfaces, technical layout, data models, etc.).
+4. **User Stories** — break the work into actionable stories.
+
+## Notes
+Below are some ideas and guardrails to keep in mind.
+
+### Constraint Area 1 — e.g., Platform / Tooling
+State any required platforms, services, or vendors that solutions must use. Example: "Any AI agents/models should be provisioned through <provider>."
+
+### Open Question / Area Needing Help
+Describe any part of the workflow where you're unsure of the right tools or approach, and note any ideas you already have. Invite alternatives.
+- Idea: your rough idea
+- Open to better approaches if they exist.
